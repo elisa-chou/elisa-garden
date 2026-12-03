@@ -195,10 +195,19 @@ plugins:
       priority: 5
       condition: not-index
   - source: "@quartz-community/comments"
-    enabled: false
+    enabled: true
     options:
       provider: giscus
-      options: {}
+      options:
+        repo: elisa-chou/elisa-garden
+        repoId: R_kgDOUEktjA
+        category: Announcements
+        categoryId: DIC_kwDOUEktjM4DMia_
+        mapping: pathname
+        strict: true
+        reactionsEnabled: true
+        inputPosition: bottom
+        lang: zh-TW
     layout:
       position: afterBody
       priority: 10
